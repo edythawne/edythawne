@@ -23,7 +23,20 @@ Apasionado por el desarrollo de software, la arquitectura limpia y el aprendizaj
 - Gestión de equipos de desarrollo ágil con SCRUM.  
 - Implementación de **Clean Architecture** en .NET y Laravel.  
 - Revisión de código y PRs siguiendo principios SOLID.  
-- Optimización de BD PostgreSQL/MySQL (índices, procedimientos almacenados).  
+- Optimización de BD PostgreSQL/MySQL (índices, procedimientos almacenados).
+
+
+### 💾 Programador | **Instituto Tecnológico Superior de Martínez de la Torre** (2020 – 2021)  
+- Desarrollo de módulos internos (ej. envío automatizado de boletas).  
+- Administración y soporte de plataformas educativas y de videoconferencia.  
+- Generación de scripts SQL para reportes académicos.  
+
+### 🏫 Administrativo | **Escuela Primaria Ford 32 Vespertino** (2019 – 2020)  
+- Administración de sistemas electrónicos de la Secretaría de Educación.  
+- Asesoría informática a docentes y alumnos.  
+
+### 🔍 Prácticas Profesionales | **Secretaría de Seguridad Pública de Veracruz** (2018)  
+- Desarrollo de un sistema de **búsqueda semántica de documentos digitales** que mejoró drásticamente la recuperación de información.  
 
 ### 💾 Backend & Frontend Developer  
 - Desarrollo de APIs y CRUDs con seguridad basada en roles.  
